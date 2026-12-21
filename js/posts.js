@@ -283,6 +283,7 @@ window.POSTS = [
         caption: "In der Redaktion: Seiten an der Wand"
       }
     ],
+       link: { href: "https://fg.hs-wismar.de/norte/norte-7/", label: "zur NORTE-Website" },
     tags: ["norte"]
   },
 
