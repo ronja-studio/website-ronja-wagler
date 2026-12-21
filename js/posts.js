@@ -130,7 +130,7 @@ window.TAGS = {
   },
 
   norte: {
-    title:   'Magazin "Norte"',
+    title:   "Magazin NORTE #7",
     project: true,
     blurb:   'Eine umfassende Betrachtung von "Wert".'
   },
@@ -230,27 +230,7 @@ window.POSTS = [
   },
 
   /* ------------------------------------------------------
-     BEISPIEL 2: Bild mit Text
-     Beides ausgefüllt. Das ist der normale Fall.
-     ------------------------------------------------------ */
-  {
-    date:  "2026-09-28",
-    title: "Erste Andrucke",
-    text: [
-      "Das Grün zieht im Druck deutlich mehr ins Gelbe als am Bildschirm. Beim nächsten Andruck mit einem kälteren Grün gegentesten."
-    ],
-    images: [
-      {
-        src:     "images/norte.jpg",
-        alt:     "Aufgeschlagene Magazinseiten in Grün und Blau, bedruckt mit der wiederholten Frage „Was ist der Wert des Denkens?“",
-        caption: "Andruck, Bogen 3"
-      }
-    ],
-    tags: ["norte", "prozess"]
-  },
-
-  /* ------------------------------------------------------
-     BEISPIEL 3: nur Bilder
+     BEISPIEL 2: nur Bilder
      Kein Text, nur schauen. Mehrere Bilder in einem
      Beitrag sind erlaubt — im Raster erscheint das erste,
      beim Anklicken alle.
@@ -276,17 +256,50 @@ window.POSTS = [
      im Journal, deshalb lohnt es sich.
      ====================================================== */
 
+  /* NORTE #7 — so sieht ein Beitrag mit VIELEN Bildern aus.
+     Jedes Bild ist ein eigenes { … }-Päckchen mit src, alt
+     und caption, getrennt durch Kommas. Das ERSTE Bild ist
+     das, was im Raster zu sehen ist — also das stärkste
+     nach vorne. Beim Anklicken erscheinen alle, in dieser
+     Reihenfolge. */
   {
-    date:  "2026-06-01",                 /* TODO: echtes Datum */
-    title: 'Magazin "Norte"',
+    date:  "2023-07-01",               
+    title: "Magazin NORTE #7",
     text: [
-      "Hier kommt der Text zum Projekt hin."
+      "In der siebten Ausgabe des Magazins NORTE setzten wir uns intensiv mit der Frage auseinander, was „Wert“ in unserer Gesellschaft, für uns persönlich, im emotionalen, monetären und nostalgischen Sinne wohl bedeutet. Entstanden sind Texte, Illustrationen, Fotos und Infografiken, die das Thema aus den verschiedensten Blickwinkeln unter die Lupe nehmen.",
+      "Es ist eine Expedition in die Tiefen des Wertbegriffs, eine Reise durch persönliche Erfahrungen, theoretische Höhenflüge und greifbare Realitäten.",
+      "Wie eine Strömung zieht uns das Magazin zunächst in persönliche Geschichten hinein, lässt uns teilhaben an individuellen Erlebnissen und Perspektiven. Von dort aus wagen wir den Aufstieg in die theoretischen Sphären des Wertbegriffs, wo wir durch Zeit und Raum reisen, bis wir schließlich wieder Boden unter den Füßen spüren – in der gegenwärtigen Realität mit ihren drängenden Fragen und möglichen Antworten. NORTE #7 ist die bisher umfangreichste Ausgabe des Magazins – und vielleicht auch die ambitionierteste. Sie lädt ein zu einer Expedition, deren Route die Redaktion zwei Jahre lang erkundet hat, um Wegweiser zu setzen für alle, die sich auf die Suche nach dem Wert der Werte begeben möchten."
     ],
     images: [
       {
-        src:     "images/norte.jpg",
-        alt:     "Aufgeschlagene Magazinseiten in Grün und Blau, bedruckt mit der wiederholten Frage „Was ist der Wert des Denkens?“",
-        caption: 'Magazin "Norte": umfassende Betrachtung von "Wert"'
+        src:     "images/norte-magazin.jpg",
+        alt:     "Hände halten das Magazin vor schwarzem Hintergrund. Auf dem weißen Cover steht in wuchernden neongrünen Buchstaben „WERT“, darunter liegen abgedruckte Kassenbons.",
+        caption: "NORTE #7"
+      },
+      {
+        src:     "images/norte-stapel.jpg",
+        alt:     "Ein Stapel von fünf Magazinen mit neongrünem Buchrücken, auf dem „WERT“ steht.",
+        caption: "NORTE #7, gestapelt"
+      },
+      {
+        src:     "images/norte-doppelseite-1.jpg",
+        alt:     "Aufgeschlagene Doppelseite: links der Text „Es ist nur ein ›e‹“ von Guido Hölker mit grüner Überschrift, rechts ein riesiges, blau verschwommenes kleines e.",
+        caption: "„Es ist nur ein ›e‹“"
+      },
+      {
+        src:     "images/norte-doppelseite-2.jpg",
+        alt:     "Aufgeschlagene Doppelseite aus der Rubrik „Wertgegenstände“: links ein Regal aus DDR-Modulen, rechts eine geschwungene Holztrompete, jeweils in Blau-Grün eingefärbt und von Text umflossen.",
+        caption: "Wertgegenstände"
+      },
+      {
+        src:     "images/norte-detail.jpg",
+        alt:     "Nahaufnahme einer grün-blauen Seite, auf der sich in weißen Großbuchstaben immer wieder die Frage „Was ist der Wert des Denkens?“ wiederholt.",
+        caption: "Was ist der Wert des Denkens?"
+      },
+      {
+        src:     "images/norte-redaktion.jpg",
+        alt:     "Zwei Personen von hinten vor einer Betonwand voller ausgedruckter Magazinseiten. Eine zeigt mit einem blauen Stift auf ein Raster aus kleinen Illustrationen, einige davon rot durchgestrichen.",
+        caption: "In der Redaktion: Seiten an der Wand"
       }
     ],
     tags: ["norte"]
