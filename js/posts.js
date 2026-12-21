@@ -183,26 +183,7 @@ window.TAGS = {
 
 window.POSTS = [
 
-  {
-    date:  "2026-10-03",
-    title: "zufall",
-    text: [
-      "Wir alle hören es und wir alle tun es: Wir reden in der Öffentlichkeit und Unbekannte können uns zuhören. Ich habe an drei Orten zugehört und alles, was ich zufällig aufgeschnappt habe, in dieser Plakatserie dargestellt."
-    ],
-    images: [
-      {
-        src:     "images/plakate-zufall-1.jpg",
-        alt:     "Drei Plakate hängen an einer Wand, man sieht verwobene schwarze Typografie auf Spiegelkarton",
-        caption: "Zufall"
-      },
-      {
-        src:     "images/plakate-zufall-2.jpg",
-        alt:     "Zwei Menschen schauen zu drei Plakaten an einer Betonwand hoch. Im Spiegelkarton spiegelt sich ein Mann in orangem Pullover.",
-        caption: "Zufall"
-      }
-    ],
-    tags: ["grafik", "konzept"]
-  },
+
 
   {
     date:  "2026-10-03",
@@ -236,12 +217,12 @@ window.POSTS = [
      beim Anklicken alle.
      ------------------------------------------------------ */
   {
-    date: "2026-09-20",
+    date: "2026-01-30",
     images: [
       {
-        src:     "images/kiruna.jpg",
-        alt:     "Schneeskulptur JEAHKAL beim Snöfestivalen in Kiruna",
-        caption: "JEAHKAL"
+        src:     "images/jeahkal-landschaft.jpg",
+        alt:     "verschneite Landschaft, schneebedeckter Wald im Hintergrund",
+        caption: "Landschaft um Kiruna"
       }
     ],
     tags: ["kiruna"]
@@ -306,16 +287,48 @@ window.POSTS = [
   },
 
   {
-    date:  "2026-03-01",                 /* TODO: echtes Datum */
-    title: "snow festival Kiruna",
+    date:  "2026-01-30",
+    title: "Snöfestivalen Kiruna",
     text: [
+      "27m³ Schnee. 3 Tage Zeit. Eine Skulptur.",
+      "Jeahkál ist Sami für Rentierflechte. Sie ist das Hauptnahrungsmittel der Rentiere, die, zusammen mit den Sami, auch in und um Kiruna leben. Dort durfte ich beim Kiruna Snöfestivalen gemeinsam mit Ilka Raupach und Matthes Golz diese Skulptur bauen. Die fragilen Ärmchen der Flechte erstrecken sich nach oben, öffnen und verbinden sich und erzeugen so Stabilität durch Berührung. Die Rentierflechte erinnert an das Gleichgewicht der Natur, welches wir unbedingt bewahren sollten.",
       "Gruppenprojekt mit Prof. Ilka Raupach, Prof. Christian Stollberg, Matthes Golz, Franz Kotte und Aljoscha Schmidt."
     ],
     images: [
       {
-        src:     "images/kiruna.jpg",
+        src:     "images/jeahkal-skulptur.jpg",
         alt:     "Schneeskulptur JEAHKAL beim Snöfestivalen in Kiruna",
         caption: "Schneeskulptur JEAHKAL, Kiruna Snöfestivalen"
+      },
+       {
+        src:     "images/jeahkal-skulptur-detail.jpg",
+        alt:     "Detail der Schneearme der Schneeskulptur JEAHKAL beim Snöfestivalen in Kiruna",
+        caption: "Detail der Schneeskulptur"
+      },
+       {
+        src:     "images/jeahkal-alle-am-arbeiten.jpg",
+        alt:     "Verschwommene Silhouetten schippen Schnee und arbeiten an Schneeskulpturen",
+        caption: "alle am Arbeiten"
+      },
+       {
+        src:     "images/jeahkal-prozess.jpg",
+        alt:     "Eine Person bohrt Löcher mit einem Eisbohrer in eine große Kugel aus Schnee",
+        caption: "die Skulptur entsteht"
+      },
+       {
+        src:     "images/jeahkal-snoefestival.jpg",
+        alt:     "Menschen gehen vor Schneeskulpturen, der Himmel leuchtet golden",
+        caption: "zu Besuch beim Snöfestivalen in Kiruna"
+      },
+       {
+        src:     "images/jeahkal-landschaft.jpg",
+        alt:     "Schneebedeckte Bäume im Vordergrund, ein verschneiter Wald im Hintergrund",
+        caption: "Landschaft bei Kiruna"
+      },
+       {
+        src:     "images/jeahkal-von-innen.jpg",
+        alt:     "Schneeskulptur JEAHKAL von innen, weiße Schneearme treffen sich vor schwarzem Himmel",
+        caption: "Blick aus der Skulptur in den Nachthimmel"
       }
     ],
     tags: ["kiruna"]
@@ -367,6 +380,27 @@ window.POSTS = [
       }
     ],
     tags: ["reflektor"]
-  }
+  },
+
+  {
+    date:  "2022-06-20",
+    title: "zufall",
+    text: [
+      "Wir alle hören es und wir alle tun es: Wir reden in der Öffentlichkeit und Unbekannte können uns zuhören. Ich habe an drei Orten zugehört und alles, was ich zufällig aufgeschnappt habe, in dieser Plakatserie dargestellt."
+    ],
+    images: [
+      {
+        src:     "images/plakate-zufall-1.jpg",
+        alt:     "Drei Plakate hängen an einer Wand, man sieht verwobene schwarze Typografie auf Spiegelkarton",
+        caption: "Zufall"
+      },
+      {
+        src:     "images/plakate-zufall-2.jpg",
+        alt:     "Zwei Menschen schauen zu drei Plakaten an einer Betonwand hoch. Im Spiegelkarton spiegelt sich ein Mann in orangem Pullover.",
+        caption: "Zufall"
+      }
+    ],
+    tags: ["grafik", "konzept"]
+  },
 
 ];
