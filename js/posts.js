@@ -142,9 +142,9 @@ window.TAGS = {
   },
 
   adorno: {
-    title:   'calendar "Buongiorno Adorno"',
+    title:   "Kalender „Buongiorno Adorno“",
     project: true,
-    blurb:   ""
+    blurb:   "Ein ewiger Kalender mit Gedanken von Theodor W. Adorno."
   },
 
   monster: {
@@ -336,16 +336,43 @@ window.POSTS = [
   },
 
   {
-    date:  "2025-12-01",                 /* TODO: echtes Datum */
-    title: 'calendar "Buongiorno Adorno"',
+    date:  "2026-01-01",
+    title: 'Kalender "Buongiorno Adorno"',
     text: [
-      "Hier kommt der Text zum Projekt hin."
+      "Teddie Adorno war einer der größten Denker seiner Zeit — und faszinierenderweise haben seine Gedanken kein Verfallsdatum. Seine scharfe Analyse und Generalkritik an der „ganzen modernen verwalteten Gesellschaft“, am Zusammenhang zwischen Ökonomie, Gesellschaft und Ich ist brutal aktuell und relevant.",
+      "Dieser Kalender ist ewig und nicht-verwaltet: Jeden Tag, Monat oder Jahr kann neu entschieden werden, welche Seite man aufhängt.", 
+      "Er ist eine Einladung: Zum Selber- und Weiterdenken. Als Gehirn- und Herzöffner. Als Selbstermächtigung."
     ],
     images: [
+       {
+        src:     "images/adorno-kalender-eingepackt.jpg",
+        alt:     "Eine Hand zieht die Kalenderblätter aus einer silbernen Hülle. Auf der Hülle steht in einem blauen Feld „öffnen zum denken“, darunter ein Text über Teddie Adorno.",
+        caption: "öffnen zum denken"
+      },
       {
-        src:     "images/adorno.jpg",
-        alt:     "",                     /* TODO: Bildbeschreibung */
-        caption: 'Kalender "Buongiorno Adorno"'
+        src:     "images/adorno-kalender.jpg",
+        alt:     "Aufgefächerte Kalenderblätter in Rosa, Grün und Grau. Oben liegt ein durchscheinendes Blatt mit gerasterter Wasseroberfläche, einem Adorno-Zitat und der Frage „Wie wäre es, einfach nur zu sein?“ in Neonpink.",
+        caption: "Der ewige Kalender"
+      },
+      {
+        src:     "images/adorno-aufklaerung-2-mit-zitat.jpg",
+        alt:     "Kalenderblatt „Aufklärung II“: ein Windhund in grauem Strickpullover an einer langen roten Leine, darunter „Wie pseudo bist du eigentlich?“. Darüber liegt ein durchscheinendes Blatt mit einem Zitat über Autonomie und das Nicht-Mitmachen.",
+        caption: "Aufklärung II, mit Zitat"
+      },
+      {
+        src:     "images/adorno-aufklaerung-2-ohne-zitat.jpg",
+        alt:     "Dasselbe Kalenderblatt ohne das durchscheinende Zitatblatt: der Windhund im Pullover mit Leine, an den Rändern die Tage 01 bis 31 und die Monate Januar bis Dezember.",
+        caption: "Aufklärung II, ohne Zitat"
+      },
+      {
+        src:     "images/adorno-gesellschaft-2-mit-zitat.jpg",
+        alt:     "Kalenderblatt „Gesellschaft II“: ineinander verschlungene Buchstabenformen in Dunkelrot und Gold, unten „Mit wem fädelst du?“. Darüber ein durchscheinendes Blatt mit einem Zitat über das feine Gefädel zwischen Menschen.",
+        caption: "Gesellschaft II, mit Zitat"
+      },
+      {
+        src:     "images/adorno-gesellschaft-2-ohne-zitat.jpg",
+        alt:     "Dasselbe Kalenderblatt ohne Zitatblatt: die verschlungenen Buchstabenformen leuchten kräftig in Dunkelrot und glänzendem Gold.",
+        caption: "Gesellschaft II, ohne Zitat"
       }
     ],
     tags: ["adorno"]
